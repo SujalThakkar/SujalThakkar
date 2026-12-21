@@ -148,8 +148,6 @@ KJ Somaiya School of Engineering · 2024 – 2028 · CGPA 9.27
 
 **Relevant Coursework:** Data Structures · Object Oriented Programming · Discrete Mathematics · Database Systems · Computer Networks
 
-**CS50x** — Introduction to Computer Science, Harvard University via edX
-
 <br>
 
 <div align="center">
